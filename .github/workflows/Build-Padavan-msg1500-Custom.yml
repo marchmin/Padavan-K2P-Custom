@@ -1,4 +1,4 @@
-name: Build-Padavan-K2P-Custom
+name: Build-MSG1500-7615-Custom
 
 on:
   workflow_dispatch:
