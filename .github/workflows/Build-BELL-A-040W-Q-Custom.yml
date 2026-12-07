@@ -121,14 +121,14 @@ jobs:
       run: |
         df -Th /workdir
         mkdir /workdir/images
-        cp rt-n56u/trunk/images/*.trx /workdir/images/{ $TNAME }-custom_${{ env.FILE_DATE }}.trx
+        cp rt-n56u/trunk/images/*.trx /workdir/images/BELL-A-040W-Q_custom_${{ env.FILE_DATE }}.trx
         ls -lh /workdir/images/
         echo "PACKAGED_OUTPUTPATH=/workdir/images" >> $GITHUB_ENV
 
     - name: Upload firmware to release
       uses: softprops/action-gh-release@master
       with:
-        tag_name: Padavan-{ $TNAME }-custom_${{ env.FILE_DATE }}
+        tag_name: Padavan-{ $TNAME }_custom_${{ env.FILE_DATE }}
         files: /workdir/images/*.trx
         body: |
            定制固件（基于 yer2018/Padavan-K2P 最新源码）
