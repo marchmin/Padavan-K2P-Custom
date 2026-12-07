@@ -55,7 +55,7 @@ jobs:
         sh dl_toolchain.sh
         [ -d "/workdir/rt-n56u/toolchain-mipsel/toolchain-3.4.x" ] && sudo ln -svf /workdir/rt-n56u/toolchain-mipsel/toolchain-3.4.x /toolchain-3.4.x
         df -hT /workdir
-        echo "FILE_DATE=$(date +"%Y%m%d")" >> $GITHUB_ENV
+        echo "FILE_DATE=$(date +"%Y%m%d%H%M%S")" >> $GITHUB_ENV
 
     - name: 应用自定义补丁（账号密码UI + 定时唤醒WOL）
       run: |
