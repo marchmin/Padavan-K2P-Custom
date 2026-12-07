@@ -1,4 +1,4 @@
-name: Build-Padavan-K2P-Custom
+name: Build-Padavan-K2P-USB-Custom
 
 on:
   workflow_dispatch:
