@@ -121,16 +121,16 @@ jobs:
       run: |
         df -Th /workdir
         mkdir /workdir/images
-        cp rt-n56u/trunk/images/*.trx /workdir/images/K2P-custom_${{ env.FILE_DATE }}.trx
+        cp rt-n56u/trunk/images/*.trx /workdir/images/{ $TNAME }-custom_${{ env.FILE_DATE }}.trx
         ls -lh /workdir/images/
         echo "PACKAGED_OUTPUTPATH=/workdir/images" >> $GITHUB_ENV
 
     - name: Upload firmware to release
       uses: softprops/action-gh-release@master
       with:
-        tag_name: Padavan-$TNAME-custom_${{ env.FILE_DATE }}
+        tag_name: Padavan-{ $TNAME }-custom_${{ env.FILE_DATE }}
         files: /workdir/images/*.trx
         body: |
-          K2P 定制固件（基于 yer2018/Padavan-K2P 最新源码）
+           定制固件（基于 yer2018/Padavan-K2P 最新源码）
           - 恢复后台账号密码修改（系统管理-系统）
           - 新增定时唤醒 WOL（系统管理-服务）
