@@ -9,7 +9,7 @@ permissions:
 env:
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   REPO_URL: https://github.com/marchmin/Padavan-K2P
-  TNAME: MSG1500
+  TNAME: MSG1500-7615
   KERNEL: 3.4
   TZ: Asia/Shanghai
 
